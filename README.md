@@ -1,3 +1,4 @@
+<img width="1402" height="1122" alt="347b0676-269c-4dba-b5e0-40d5469c0a68" src="https://github.com/user-attachments/assets/b853e0f0-5ea2-468f-b7e4-3d393fab1807" />
 # Manual Insert — Style Spec
 
 A portable visual style for technical illustration. Attach `style-spec-manual-insert.md` to any image request and the subject is the only thing you have to think about.
